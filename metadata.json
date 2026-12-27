@@ -1,0 +1,6 @@
+{
+  "name": "TruthLens AI",
+  "description": "AI-powered news and misinformation screening platform with on-device NLP classifiers, URL verification, and local SQLite history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
